@@ -98,6 +98,7 @@
   .g:nth-child(4){grid-row:span 2}
   .g:nth-child(6){grid-column:span 2}
   .g img,.g .ph{transition:transform .6s}
+  .g img{object-position:50% 25%}
   .g:hover img,.g:hover .ph{transform:scale(1.05)}
 
   /* about */
@@ -242,9 +243,17 @@
 const CONFIG = {
   email: "contacto@piikarablood.com",           // ← email real
   images: {
-    hero:  "",                                   // foto principal (vertical, 4:5)
-    about: "",                                   // foto "sobre mí" (vertical, 3:4)
-    gallery: ["", "", "", "", "", "", ""]        // 7 fotos de la galería
+    hero:  "img/foto-05.jpg",                    // foto principal (vertical, 4:5)
+    about: "img/foto-02.jpg",                    // foto "sobre mí" (vertical, 3:4)
+    gallery: [                                   // 7 fotos de la galería
+      "img/foto-01.jpg",                         // 1: grande (horizontal)
+      "img/foto-02.jpg",
+      "img/foto-03.jpg",
+      "img/foto-04.jpg",                         // 4: alta (vertical, cuerpo entero)
+      "img/foto-05.jpg",
+      "img/foto-06.jpg",                         // 6: ancha (horizontal)
+      "img/foto-07.jpg"
+    ]
   },
   stats: [
     { n: "XXk", l: "Seguidores" },
